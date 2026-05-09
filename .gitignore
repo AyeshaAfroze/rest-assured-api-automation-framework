@@ -1,0 +1,8 @@
+.gradle/
+build/
+allure-results/
+allure-report/
+*.log
+.idea/
+.vscode/
+out/
